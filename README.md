@@ -1,6 +1,6 @@
 # Superposed ♟️⚛️
 
-### Live: [play it in the browser](https://YOUR-GITHUB-USERNAME.github.io/superposed/) — no install, thanks to WebAssembly
+### Live: [play it in the browser](https://seharish-fatima.github.io/Superposed/) — no install, thanks to WebAssembly
 
 Every "quantum chess" project on GitHub does the same trick: draw the piece in two places, call it superposition, move on. The physics is a paint job. This one plays it for real — the ghost square actually blocks, the capture actually gambles, the collapse actually collapses — and the AI runs **expectiminimax**, the textbook-correct search algorithm for games with chance nodes, because once measurement is real, minimax alone is the wrong tool.
 
